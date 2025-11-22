@@ -1,0 +1,12 @@
+[package]
+name = "rust-web-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4"
+chrono = "0.4.37"
+dotenvy = "0.15.7"
+futures-util = "0.3.30"
+mongodb = "2.8.2"
+serde = "1.0.197"
